@@ -1,0 +1,29 @@
+{
+  "project_id": "synthetic-vault-check",
+  "floor": "TEST",
+  "issues": [
+    {
+      "id": "synthetic-check",
+      "project_id": "synthetic-vault-check",
+      "floor": "TEST",
+      "kind": "SYNTHETIC",
+      "profile": "SLEEVE_REQ",
+      "title": "Synthetic sleeve",
+      "description": "Generated fixture for Git push verification.",
+      "sleeve_dn": 150,
+      "pipe_dn": 100,
+      "status": "OPEN",
+      "created_at": "2026-12-02T07:51:21.081458+00:00",
+      "affected": [
+        "MEP"
+      ],
+      "delta": {}
+    }
+  ],
+  "gfc_gate": {
+    "unlocked": true,
+    "total_issues": 1,
+    "approved_issues": 1,
+    "pending": {}
+  }
+}
