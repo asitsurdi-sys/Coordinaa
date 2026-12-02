@@ -1,0 +1,17 @@
+{
+  "project_id": "synthetic-vault-check",
+  "name": "Synthetic Vault Check",
+  "code": "SYNTHETIC",
+  "tower": "SYNTHETIC",
+  "location": "Test data",
+  "default_f2f_mm": 3000.0,
+  "default_beam_mm": 450.0,
+  "default_clg_mm": 2400.0,
+  "acc_hub_id": "",
+  "acc_project_id": "",
+  "acc_folder_id": "",
+  "git_remote_url": "https://github.com",
+  "created_at": "2026-12-02T07:51:20.902593+00:00",
+  "updated_at": "2026-12-02T07:51:20.902593+00:00",
+  "id": "synthetic-vault-check"
+}
