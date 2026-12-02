@@ -20,10 +20,5 @@
       "delta": {}
     }
   ],
-  "gfc_gate": {
-    "unlocked": true,
-    "total_issues": 1,
-    "approved_issues": 1,
-    "pending": {}
-  }
+  "fix_summary": {}
 }
